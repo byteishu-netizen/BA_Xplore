@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="skyNat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1B2A"/>
+      <stop offset="52%" stop-color="#1D3557"/>
+      <stop offset="82%" stop-color="#D48C46"/>
+      <stop offset="100%" stop-color="#F2B857"/>
+    </linearGradient>
+    <linearGradient id="peakSun" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F8D28C"/>
+      <stop offset="55%" stop-color="#C97B36"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EFE6" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#F5EFE6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0B0F14" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#skyNat)"/>
+  <!-- Sun Halo -->
+  <circle cx="560" cy="360" r="140" fill="#F2B857" fill-opacity="0.16"/>
+  <circle cx="560" cy="360" r="68" fill="#F8D28C" fill-opacity="0.35"/>
+  <!-- Distant Ridge -->
+  <path d="M0 640 L120 490 L220 555 L360 390 L485 510 L620 350 L740 465 L800 420 L800 1000 L0 1000 Z" fill="#162334"/>
+  <!-- Illuminated Himalayan Faces -->
+  <path d="M360 390 L485 510 L420 560 L315 510 Z" fill="url(#peakSun)" fill-opacity="0.85"/>
+  <path d="M620 350 L740 465 L665 540 L560 470 Z" fill="url(#peakSun)" fill-opacity="0.92"/>
+  <!-- Midground Forested Ridge -->
+  <path d="M0 720 Q180 620 380 710 T800 660 L800 1000 L0 1000 Z" fill="#0F1924"/>
+  <!-- Alpine Terraces & Mist -->
+  <rect y="560" width="800" height="440" fill="url(#mist)"/>
+  <path d="M0 820 Q220 760 430 830 T800 790 L800 1000 L0 1000 Z" fill="#0B0F14"/>
+  <!-- Pine Silhouettes -->
+  <path d="M90 820 L105 760 L120 820 Z M130 825 L148 745 L166 825 Z M650 805 L670 720 L690 805 Z M700 815 L716 755 L732 815 Z" fill="#080B0F"/>
+  <!-- Subtle Camera Frame Marks -->
+  <path d="M44 74 V44 H74 M726 44 H756 V74 M44 926 V956 H74 M726 956 H756 V926" stroke="#F5EFE6" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="56" y="925" fill="#F5EFE6" fill-opacity="0.7" font-family="Georgia, serif" font-size="22" letter-spacing="4">01 · EXPLORE NATURE · ANNAPURNA RIDGE</text>
+</svg>
