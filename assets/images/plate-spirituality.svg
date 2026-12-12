@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#09101D"/>
+      <stop offset="55%" stop-color="#1E2A44"/>
+      <stop offset="100%" stop-color="#3C2D3D"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.68" r="0.35">
+      <stop offset="0%" stop-color="#F7C948" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F7C948" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#duskSky)"/>
+  <rect width="800" height="1000" fill="url(#lampGlow)"/>
+  <!-- Prayer Flags Diagonal Lines -->
+  <path d="M40 240 L400 140 L760 240" stroke="#F5EFE6" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Five Sacred Colors of Prayer Flags -->
+  <rect x="115" y="196" width="26" height="32" transform="rotate(-14 115 196)" fill="#2F6DB3" fill-opacity="0.8"/>
+  <rect x="165" y="182" width="26" height="32" transform="rotate(-14 165 182)" fill="#F5EFE6" fill-opacity="0.85"/>
+  <rect x="215" y="168" width="26" height="32" transform="rotate(-14 215 168)" fill="#C94038" fill-opacity="0.85"/>
+  <rect x="265" y="155" width="26" height="32" transform="rotate(-14 265 155)" fill="#2E7D5B" fill-opacity="0.85"/>
+  <rect x="315" y="142" width="26" height="32" transform="rotate(-14 315 142)" fill="#E5A93B" fill-opacity="0.9"/>
+  <rect x="460" y="146" width="26" height="32" transform="rotate(14 460 146)" fill="#2F6DB3" fill-opacity="0.8"/>
+  <rect x="510" y="160" width="26" height="32" transform="rotate(14 510 160)" fill="#F5EFE6" fill-opacity="0.85"/>
+  <rect x="560" y="174" width="26" height="32" transform="rotate(14 560 174)" fill="#C94038" fill-opacity="0.85"/>
+  <rect x="610" y="188" width="26" height="32" transform="rotate(14 610 188)" fill="#2E7D5B" fill-opacity="0.85"/>
+  <rect x="660" y="202" width="26" height="32" transform="rotate(14 660 202)" fill="#E5A93B" fill-opacity="0.9"/>
+  <!-- Boudhanath Stupa Silhouette -->
+  <rect x="170" y="690" width="460" height="75" fill="#131822"/>
+  <rect x="210" y="635" width="380" height="55" fill="#18202D"/>
+  <!-- White Dome -->
+  <path d="M230 635 C230 480 570 480 570 635 Z" fill="#EAE3D5" fill-opacity="0.92"/>
+  <!-- Harmika Box with Wisdom Eyes -->
+  <rect x="348" y="445" width="104" height="58" fill="#F2B857"/>
+  <circle cx="378" cy="472" r="7" fill="#0B0F14"/>
+  <circle cx="422" cy="472" r="7" fill="#0B0F14"/>
+  <!-- Spire -->
+  <polygon points="356,445 444,445 408,290 392,290" fill="#D4943A"/>
+  <line x1="400" y1="250" x2="400" y2="290" stroke="#F8D28C" stroke-width="4"/>
+  <!-- Butter Lamps Glow Dots -->
+  <circle cx="280" cy="765" r="7" fill="#F7C948"/>
+  <circle cx="340" cy="765" r="7" fill="#F7C948"/>
+  <circle cx="400" cy="765" r="9" fill="#FFE082"/>
+  <circle cx="460" cy="765" r="7" fill="#F7C948"/>
+  <circle cx="520" cy="765" r="7" fill="#F7C948"/>
+  <rect y="775" width="800" height="225" fill="#0B0F14"/>
+  <path d="M44 74 V44 H74 M726 44 H756 V74 M44 926 V956 H74 M726 956 H756 V926" stroke="#F5EFE6" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="56" y="925" fill="#F5EFE6" fill-opacity="0.7" font-family="Georgia, serif" font-size="22" letter-spacing="4">05 · RELIGION &amp; SPIRITUALITY · SACRED NEPAL</text>
+</svg>

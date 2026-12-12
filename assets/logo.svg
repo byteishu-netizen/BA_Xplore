@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="BA_Xplore Logo">
+  <defs>
+    <linearGradient id="sunGold" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2B857" />
+      <stop offset="100%" stop-color="#C86D2D" />
+    </linearGradient>
+  </defs>
+  <!-- Viewfinder Frame -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F1419" stroke="url(#sunGold)" stroke-width="2" />
+  <!-- Viewfinder Corner Ticks -->
+  <path d="M13 18V13H18M46 13H51V18M13 46V51H18M46 51H51V46" stroke="#F5EFE6" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Golden Himalayan Sun -->
+  <circle cx="41" cy="21" r="5" fill="url(#sunGold)" />
+  <!-- Himalayan Peaks & Cairn Ridge -->
+  <path d="M11 46L24.5 23L33.5 37.5L40 28.5L53 46H11Z" fill="url(#sunGold)" fill-opacity="0.22" />
+  <path d="M11 46L24.5 23L33.5 37.5L40 28.5L53 46" stroke="#F5EFE6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Aperture Ring Accent -->
+  <circle cx="24.5" cy="34.5" r="3" fill="#0F1419" stroke="url(#sunGold)" stroke-width="1.8" />
+</svg>

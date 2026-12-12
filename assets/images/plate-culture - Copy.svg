@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="culGlow" cx="0.5" cy="0.42" r="0.58">
+      <stop offset="0%" stop-color="#B83B3B"/>
+      <stop offset="48%" stop-color="#5B1B24"/>
+      <stop offset="100%" stop-color="#0E1218"/>
+    </radialGradient>
+    <linearGradient id="marigold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7C948"/>
+      <stop offset="100%" stop-color="#D96B27"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#culGlow)"/>
+  <!-- Traditional Mandala / Dhaka Geometric Halo -->
+  <circle cx="400" cy="430" r="245" stroke="#F2B857" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="400" cy="430" r="190" stroke="#F2B857" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="400" cy="430" r="135" stroke="#F5EFE6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Dhaka Diamond Motifs -->
+  <polygon points="400,220 455,275 400,330 345,275" fill="url(#marigold)" fill-opacity="0.28" stroke="#F2B857" stroke-width="2"/>
+  <polygon points="400,530 455,585 400,640 345,585" fill="url(#marigold)" fill-opacity="0.28" stroke="#F2B857" stroke-width="2"/>
+  <polygon points="190,430 245,375 300,430 245,485" fill="url(#marigold)" fill-opacity="0.28" stroke="#F2B857" stroke-width="2"/>
+  <polygon points="500,430 555,375 610,430 555,485" fill="url(#marigold)" fill-opacity="0.28" stroke="#F2B857" stroke-width="2"/>
+  <!-- Marigold Garlands Swag -->
+  <path d="M40 160 Q220 300 400 180 Q580 300 760 160" stroke="url(#marigold)" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <path d="M80 180 Q240 340 400 220 Q560 340 720 180" stroke="#F2B857" stroke-opacity="0.5" stroke-width="2"/>
+  <!-- Center Cultural Crown / Lakhe & Festival Crest Silhouette -->
+  <circle cx="400" cy="430" r="56" fill="#140C10" stroke="url(#marigold)" stroke-width="4"/>
+  <circle cx="400" cy="430" r="20" fill="#B83B3B" stroke="#F8D28C" stroke-width="2"/>
+  <rect y="780" width="800" height="220" fill="#0B0F14"/>
+  <path d="M44 74 V44 H74 M726 44 H756 V74 M44 926 V956 H74 M726 956 H756 V926" stroke="#F5EFE6" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="56" y="925" fill="#F5EFE6" fill-opacity="0.7" font-family="Georgia, serif" font-size="22" letter-spacing="4">03 · CELEBRATE CULTURE · LIVING FESTIVALS</text>
+</svg>

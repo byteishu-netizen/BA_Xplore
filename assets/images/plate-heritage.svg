@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="skyHer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1716"/>
+      <stop offset="55%" stop-color="#4A251D"/>
+      <stop offset="100%" stop-color="#C87436"/>
+    </linearGradient>
+    <linearGradient id="roofGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2B857"/>
+      <stop offset="100%" stop-color="#8A4B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#skyHer)"/>
+  <circle cx="400" cy="310" r="190" fill="#E09F3E" fill-opacity="0.13"/>
+  <!-- Five-tiered Pagoda Temple Silhouette (Nyatapola / Durbar Square motif) -->
+  <!-- Base Plinths -->
+  <rect x="200" y="760" width="400" height="45" fill="#2A1612"/>
+  <rect x="235" y="715" width="330" height="45" fill="#351C16"/>
+  <rect x="270" y="675" width="260" height="40" fill="#42231B"/>
+  <!-- Core Walls & Tiers -->
+  <rect x="300" y="590" width="200" height="85" fill="#1C100E"/>
+  <path d="M235 595 L400 525 L565 595 Z" fill="url(#roofGold)"/>
+  <rect x="322" y="485" width="156" height="60" fill="#1C100E"/>
+  <path d="M262 490 L400 428 L538 490 Z" fill="url(#roofGold)"/>
+  <rect x="342" y="395" width="116" height="50" fill="#1C100E"/>
+  <path d="M290 400 L400 345 L510 400 Z" fill="url(#roofGold)"/>
+  <rect x="360" y="315" width="80" height="45" fill="#1C100E"/>
+  <path d="M318 320 L400 268 L482 320 Z" fill="url(#roofGold)"/>
+  <path d="M348 255 L400 205 L452 255 Z" fill="#F2B857"/>
+  <!-- Gajur Pinnacle -->
+  <line x1="400" y1="150" x2="400" y2="210" stroke="#F8D28C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="400" cy="176" r="8" fill="#F8D28C"/>
+  <!-- Carved Newari Wooden Window Lattice Accent -->
+  <rect x="372" y="612" width="56" height="48" fill="#B83B3B" fill-opacity="0.55" stroke="#F2B857" stroke-width="2"/>
+  <line x1="400" y1="612" x2="400" y2="660" stroke="#F2B857" stroke-width="1.5"/>
+  <line x1="372" y1="636" x2="428" y2="636" stroke="#F2B857" stroke-width="1.5"/>
+  <!-- Courtyard Shadow -->
+  <rect y="805" width="800" height="195" fill="#0B0F14"/>
+  <path d="M44 74 V44 H74 M726 44 H756 V74 M44 926 V956 H74 M726 956 H756 V926" stroke="#F5EFE6" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="56" y="925" fill="#F5EFE6" fill-opacity="0.7" font-family="Georgia, serif" font-size="22" letter-spacing="4">02 · DISCOVER HERITAGE · KATHMANDU VALLEY</text>
+</svg>
